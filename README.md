@@ -50,7 +50,7 @@ Volume 2 covers intermediate Python concepts, including:
 
 ## Author
 
-Ayush
+Ayush.
 
 ---
 
